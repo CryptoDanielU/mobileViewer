@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Webtoon Mobile Viewer",
+    "slug": "webtoon-mobile-viewer",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.codex.webtoonmobileviewer",
+      "adaptiveIcon": {
+        "backgroundColor": "#111318"
+      }
+    },
+    "plugins": [
+      "expo-screen-orientation"
+    ]
+  }
+}
